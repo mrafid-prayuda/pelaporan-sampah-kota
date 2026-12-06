@@ -18,5 +18,5 @@ Aplikasi mobile dan backend terintegrasi berbasis **Flutter**, **Node.js (Expres
 
 ## Cara Menjalankan Lokal
 
-1. **Backend (`server-api`):** Masuk ke folder `server-api`, salin `.env.example` menjadi `.env`, isi konfigurasi URI MongoDB beserta kredensial *Firebase Admin SDK*, lalu jalankan `npm install` dan `npm start`.
-2. **Aplikasi Android (`mobile-app`):** Masuk ke folder `mobile-app`, pasang file konfigurasi `google-services.json` milik proyek Firebase kamu di `android/app/`, sesuaikan *base URL* API, lalu jalankan `flutter pub get` dan `flutter run`.
+1. **Backend (`api_server`):** Masuk ke folder `api_server`, salin `.env.example` menjadi `.env`, isi konfigurasi URI MongoDB beserta kredensial *Firebase Admin SDK*, lalu jalankan `npm install` dan `npm start`.
+2. **Aplikasi Android (`apps`):** Masuk ke folder `apps`, pasang file konfigurasi `google-services.json` milik proyek Firebase kamu di `android/app/`, sesuaikan *base URL* API, lalu jalankan `flutter pub get` dan `flutter run`.
