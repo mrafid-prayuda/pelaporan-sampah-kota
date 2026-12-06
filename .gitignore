@@ -1,0 +1,46 @@
+# Dependencies & Build Outputs (Node.js, Quasar, Vue, Laravel)
+node_modules/
+dist/
+.quasar/
+.nuxt/
+.next/
+vendor/
+
+# Flutter & Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# Mobile Binary & Large Media (Upload via GitHub Releases)
+*.apk
+*.aab
+*.ipa
+
+# Environment & Secret Credentials
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+*firebase-adminsdk*.json
+
+# Python & AI Models
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

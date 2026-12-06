@@ -1,0 +1,82 @@
+name: apps
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.5
+  awesome_dialog: ^3.3.0
+  carousel_slider: ^5.1.2
+  http: ^1.6.0
+  video_player: ^2.11.1
+  image_picker: ^1.2.2
+  geolocator: ^14.0.3
+  flutter_map: ^8.3.0
+  map_location_picker: ^3.1.0
+  url_launcher: ^6.3.2
+  intl: ^0.20.3
+  firebase_core: ^4.13.0
+  firebase_messaging: ^16.5.0
+  image: 4.1.3
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/Logo/Green Logo Mini.png
+    - assets/images/Logo/Green Logo.png
+    - assets/images/Logo/White Logo Mini.png
+    - assets/images/Logo/White Logo.png
+    - assets/images/Slash.png
+    - assets/images/banner/Apa itu Lapor Bersih.png
+    - assets/images/banner/Definisi Lapor Bersih.png
+    - assets/images/icon/album.png
+    - assets/images/icon/calendar.png
+    - assets/images/icon/cloudy.png
+    - assets/images/icon/credit-card.png
+    - assets/images/icon/document.png
+    - assets/images/icon/gallery.png
+    - assets/images/icon/guide-book.png
+    - assets/images/icon/open-book.png
+    - assets/images/icon/report.png
+    - assets/images/icon/delete.png
+    - assets/images/icon/analysist.png
+    - assets/images/icon/check.png
+    - assets/images/icon/checklist.png
+    - assets/images/icon/remove.png
+    - assets/images/icon/stopwatch.png
+    - assets/images/icon/technical-support.png
+    - assets/images/icon/logout.png
+    - assets/images/icon/personal-information.png
+    - assets/images/icon/information.png
+    - assets/images/icon/man.png
+    - assets/images/icon/pin.png
+    - assets/images/icon/sim.png
+    - assets/images/icon/profile.png
+    - assets/images/icon/timer.png
+
+  fonts:
+    - family: Lexend
+      fonts:
+        - asset: assets/fonts/Lexend-Regular.ttf
+        - asset: assets/fonts/Lexend-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Lexend-Light.ttf
+          weight: 400
